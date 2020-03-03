@@ -1,6 +1,7 @@
 ## Release a new version.
 
 * Update CHANGELOG.md
+* Touch version number
 * Create a tag, this will start a github action which builds the app and create a release draft.
 * Approve the release draft and make it public.
 
