@@ -11,4 +11,4 @@
 
 ## DrawBot RoboFont extension
 
-* update the extension 
+* update the [DrawBot RoboFont extension](https://github.com/typemytype/drawbotrobofontextension)
