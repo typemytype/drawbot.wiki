@@ -1,5 +1,8 @@
 ## Release a new version.
 
+* run extractors to update auto generated parts of DrawBot:
+  * `scripting/generateDrawBotInit.py` to update the init.py
+  * `scripting/imageObjectCodeExtractor.py` to update the context/tools/imageObject.py
 * Update CHANGELOG.md
 * Touch version number
 * Create a tag, this will start a github action which builds the app and create a release draft.
